@@ -16,11 +16,11 @@
 
 **③ 관련 코드 및 설명**
 
-[linked_list.py 4~9행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/linked_list.py#L4-L9) — data는 데이터, prev는 앞 노드, next는 뒤 노드를 가리킵니다.
+[linked_list.py 4~9행](linked_list.py#L4-L9) — data는 데이터, prev는 앞 노드, next는 뒤 노드를 가리킵니다.
 
-[linked_list.py 18~34행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/linked_list.py#L18-L34) — 새 노드를 앞이나 뒤에 연결하고 양 끝을 갱신합니다.
+[linked_list.py 18~34행](linked_list.py#L18-L34) — 새 노드를 앞이나 뒤에 연결하고 양 끝을 갱신합니다.
 
-[linked_list.py 36~62행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/linked_list.py#L36-L62) — 양옆을 이어 노드를 빼고, 이동할 때는 같은 노드를 맨 앞에 다시 붙입니다.
+[linked_list.py 36~62행](linked_list.py#L36-L62) — 양옆을 이어 노드를 빼고, 이동할 때는 같은 노드를 맨 앞에 다시 붙입니다.
 
 <a name="q7"></a>
 
@@ -36,7 +36,7 @@
 
 **③ 관련 코드 및 설명**
 
-[hash_map.py 16~21행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/hash_map.py#L16-L21) — 31을 곱해 글자 순서를 계산에 반영합니다. 매번 하위 32비트만 남기고 마지막에 칸 번호를 구합니다.
+[hash_map.py 16~21행](hash_map.py#L16-L21) — 31을 곱해 글자 순서를 계산에 반영합니다. 매번 하위 32비트만 남기고 마지막에 칸 번호를 구합니다.
 
 <a name="q8"></a>
 
@@ -52,9 +52,9 @@
 
 **③ 관련 코드 및 설명**
 
-[hash_map.py 24~39행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/hash_map.py#L24-L39) — 같은 버킷의 노드를 따라가며 키를 비교합니다. 새 키는 앞에 붙이고 같은 키는 값만 바꿉니다.
+[hash_map.py 24~39행](hash_map.py#L24-L39) — 같은 버킷의 노드를 따라가며 키를 비교합니다. 새 키는 앞에 붙이고 같은 키는 값만 바꿉니다.
 
-[hash_map.py 63~69행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/hash_map.py#L63-L69) — 키가 일치한 노드만 삭제합니다.
+[hash_map.py 63~69행](hash_map.py#L63-L69) — 키가 일치한 노드만 삭제합니다.
 
 <a name="q9"></a>
 
@@ -70,9 +70,9 @@
 
 **③ 관련 코드 및 설명**
 
-[hash_map.py 39~42행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/hash_map.py#L39-L42) — 새 키를 넣은 뒤 키 수의 4배가 버킷 수의 3배를 넘는지 확인합니다.
+[hash_map.py 39~42행](hash_map.py#L39-L42) — 새 키를 넣은 뒤 키 수의 4배가 버킷 수의 3배를 넘는지 확인합니다.
 
-[hash_map.py 44~54행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/hash_map.py#L44-L54) — 두 배 크기의 배열에 기존 키와 값을 다시 배치합니다.
+[hash_map.py 44~54행](hash_map.py#L44-L54) — 두 배 크기의 배열에 기존 키와 값을 다시 배치합니다.
 
 <a name="q10"></a>
 
@@ -88,11 +88,11 @@ LRU 구현에서 "해시맵 + 이중 연결 리스트"가 각각 어떤 역할�
 
 **③ 관련 코드 및 설명**
 
-[store.py 12~20행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L12-L20) — 각 키의 Entry에 값과 사용 순서 노드의 위치를 보관합니다.
+[store.py 12~20행](store.py#L12-L20) — 각 키의 Entry에 값과 사용 순서 노드의 위치를 보관합니다.
 
-[store.py 56~58행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L56-L58) — 새 키를 리스트 맨 앞에 놓고 그 노드를 해시맵에서 찾을 수 있게 합니다.
+[store.py 56~58행](store.py#L56-L58) — 새 키를 리스트 맨 앞에 놓고 그 노드를 해시맵에서 찾을 수 있게 합니다.
 
-[store.py 65~68행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L65-L68) — 리스트 맨 뒤에서 제거할 키를 고릅니다.
+[store.py 65~68행](store.py#L65-L68) — 리스트 맨 뒤에서 제거할 키를 고릅니다.
 
 <a name="q11"></a>
 
@@ -108,11 +108,11 @@ O(1) LRU 달성 원리를 "조회(해시) + 갱신(리스트 이동)" 관점에�
 
 **③ 관련 코드 및 설명**
 
-[hash_map.py 56~58행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/hash_map.py#L56-L58) — 해시로 고른 칸에서 키를 찾습니다. 충돌이 많으면 비교 횟수가 늘어납니다.
+[hash_map.py 56~58행](hash_map.py#L56-L58) — 해시로 고른 칸에서 키를 찾습니다. 충돌이 많으면 비교 횟수가 늘어납니다.
 
-[store.py 90~95행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L90-L95) — 조회에 성공하면 저장해 둔 노드 위치를 넘깁니다.
+[store.py 90~95행](store.py#L90-L95) — 조회에 성공하면 저장해 둔 노드 위치를 넘깁니다.
 
-[linked_list.py 58~62행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/linked_list.py#L58-L62) — 앞뒤 연결을 바꿔 해당 노드를 맨 앞으로 옮깁니다.
+[linked_list.py 58~62행](linked_list.py#L58-L62) — 앞뒤 연결을 바꿔 해당 노드를 맨 앞으로 옮깁니다.
 
 <a name="q12"></a>
 
@@ -128,11 +128,11 @@ TTL 관리에 힙을 사용한 이유(가장 빠른 만료를 빠르게 찾는 �
 
 **③ 관련 코드 및 설명**
 
-[min_heap.py 22~23행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/min_heap.py#L22-L23) — 배열의 첫 칸에서 가장 이른 예약을 읽습니다.
+[min_heap.py 22~23행](min_heap.py#L22-L23) — 배열의 첫 칸에서 가장 이른 예약을 읽습니다.
 
-[store.py 45~50행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L45-L50) — 맨 위가 만료됐으면 삭제한 뒤 다음 예약을 확인합니다.
+[store.py 45~50행](store.py#L45-L50) — 맨 위가 만료됐으면 삭제한 뒤 다음 예약을 확인합니다.
 
-[min_heap.py 63~80행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/min_heap.py#L63-L80) — 항목을 위나 아래로 옮겨 가장 이른 예약이 맨 위에 오도록 합니다.
+[min_heap.py 63~80행](min_heap.py#L63-L80) — 항목을 위나 아래로 옮겨 가장 이른 예약이 맨 위에 오도록 합니다.
 
 <a name="q13"></a>
 
@@ -148,11 +148,11 @@ TTL 관리에 힙을 사용한 이유(가장 빠른 만료를 빠르게 찾는 �
 
 **③ 관련 코드 및 설명**
 
-[store.py 52~64행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L52-L64) — 한도 0은 무제한입니다. 덮어쓸 때는 기존 크기를 빼서 중복 계산을 막습니다.
+[store.py 52~64행](store.py#L52-L64) — 한도 0은 무제한입니다. 덮어쓸 때는 기존 크기를 빼서 중복 계산을 막습니다.
 
-[store.py 65~68행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L65-L68) — 한도 이내가 될 때까지 맨 뒤의 키를 지우고 evicted_keys를 올립니다.
+[store.py 65~68행](store.py#L65-L68) — 한도 이내가 될 때까지 맨 뒤의 키를 지우고 evicted_keys를 올립니다.
 
-[store.py 38~43행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L38-L43) — 지운 항목의 크기만큼 used_memory를 줄입니다. 직접 삭제와 시간 만료는 제거 횟수에 더하지 않습니다.
+[store.py 38~43행](store.py#L38-L43) — 지운 항목의 크기만큼 used_memory를 줄입니다. 직접 삭제와 시간 만료는 제거 횟수에 더하지 않습니다.
 
 <a name="q14"></a>
 
@@ -168,9 +168,9 @@ GET 명령어 전체 흐름을 순서대로 설명할 수 있는가? (TTL 확인
 
 **③ 관련 코드 및 설명**
 
-[store.py 71~73행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L71-L73) — 명령을 시작할 때 만료된 키를 정리합니다.
+[store.py 71~73행](store.py#L71-L73) — 명령을 시작할 때 만료된 키를 정리합니다.
 
-[store.py 86~95행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L86-L95) — 87행에서 키를 찾습니다. 키가 없으면 92행에서 끝나고, 있을 때만 94행에서 사용 순서를 바꿉니다.
+[store.py 86~95행](store.py#L86-L95) — 87행에서 키를 찾습니다. 키가 없으면 92행에서 끝나고, 있을 때만 94행에서 사용 순서를 바꿉니다.
 
 <a name="q15"></a>
 
@@ -186,9 +186,9 @@ GET 명령어 전체 흐름을 순서대로 설명할 수 있는가? (TTL 확인
 
 **③ 관련 코드 및 설명**
 
-[store.py 12~20행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L12-L20) — 현재 Entry에 사용 횟수와 그룹 위치를 추가할 수 있습니다. 사용할 때마다 횟수가 하나 높은 그룹으로 옮깁니다.
+[store.py 12~20행](store.py#L12-L20) — 현재 Entry에 사용 횟수와 그룹 위치를 추가할 수 있습니다. 사용할 때마다 횟수가 하나 높은 그룹으로 옮깁니다.
 
-[store.py 65~68행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L65-L68) — 현재는 전체 리스트의 꼬리를 고릅니다. LFU로 바꿀 때는 최소 횟수 그룹의 꼬리를 고르도록 이 부분을 바꿉니다.
+[store.py 65~68행](store.py#L65-L68) — 현재는 전체 리스트의 꼬리를 고릅니다. LFU로 바꿀 때는 최소 횟수 그룹의 꼬리를 고르도록 이 부분을 바꿉니다.
 
 <a name="q16"></a>
 
@@ -204,11 +204,11 @@ GET 명령어 전체 흐름을 순서대로 설명할 수 있는가? (TTL 확인
 
 **③ 관련 코드 및 설명**
 
-[store.py 45~50행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L45-L50) — 만료된 예약이 남아 있는 동안 한 명령에서 계속 삭제합니다.
+[store.py 45~50행](store.py#L45-L50) — 만료된 예약이 남아 있는 동안 한 명령에서 계속 삭제합니다.
 
-[store.py 82~84행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L82-L84) — KEYS가 모든 키를 하나의 출력으로 만듭니다.
+[store.py 82~84행](store.py#L82-L84) — KEYS가 모든 키를 하나의 출력으로 만듭니다.
 
-[scale.py 8~27행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/scale.py#L8-L27) — 10만 건의 기한을 같은 시각으로 설정합니다. 가상 시각 59초에는 10만 건, 60초와 61초에는 0건입니다. 세 시점의 처리 시간을 비교합니다.
+[scale.py 8~27행](scale.py#L8-L27) — 10만 건의 기한을 같은 시각으로 설정합니다. 가상 시각 59초에는 10만 건, 60초와 61초에는 0건입니다. 세 시점의 처리 시간을 비교합니다.
 
 <a name="q17"></a>
 
@@ -224,8 +224,8 @@ GET 명령어 전체 흐름을 순서대로 설명할 수 있는가? (TTL 확인
 
 **③ 관련 코드 및 설명**
 
-[store.py 52~55행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L52-L55) — 현재는 키와 값의 UTF-8 바이트 수만 더합니다.
+[store.py 52~55행](store.py#L52-L55) — 현재는 키와 값의 UTF-8 바이트 수만 더합니다.
 
-[scale.py 28~31행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/scale.py#L28-L31) — 10만 건이 모두 만료되면 used_memory는 0이지만 버킷은 262,144개 남습니다. 저장한 값의 크기와 프로그램이 쓰는 실제 메모리가 다른 이유입니다.
+[scale.py 28~31행](scale.py#L28-L31) — 10만 건이 모두 만료되면 used_memory는 0이지만 버킷은 262,144개 남습니다. 저장한 값의 크기와 프로그램이 쓰는 실제 메모리가 다른 이유입니다.
 
 [전체 목차](README.md)

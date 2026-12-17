@@ -1,4 +1,7 @@
 """네트워크나 실시간 대기 없이 경계 시각과 내부 구조를 검사한다."""
+from pathlib import Path
+import subprocess
+import sys
 import unittest
 
 from hash_map import HashMap
@@ -234,6 +237,28 @@ class CommandTests(unittest.TestCase):
         self.cmd("KEYS", "(empty array)")
         self.assertEqual(self.db.used_memory, 0)
         self.assertIsNone(self.db.recent.head)
+
+
+class ReplTests(unittest.TestCase):
+    """실제 프로그램에서 입력, 프롬프트, 오류 후 계속 실행과 종료를 검사한다."""
+
+    def test_prompt_recovery_and_exit(self):
+        script = Path(__file__).with_name("mini_redis.py")
+        for stop in ("exit", "quit"):
+            with self.subTest(stop=stop):
+                result = subprocess.run(
+                    [sys.executable, "-B", "-X", "utf8", str(script)],
+                    input=f'GET\nSET k "한 글"\nGET k\n{stop}\nGET k\n',
+                    capture_output=True, encoding="utf-8", timeout=5, check=True,
+                )
+                self.assertEqual(result.stderr, "")
+                self.assertEqual(
+                    result.stdout,
+                    "mini-redis> (error) ERR wrong number of arguments for 'GET' command\n"
+                    "mini-redis> OK\n"
+                    'mini-redis> "한 글"\n'
+                    "mini-redis> ",
+                )
 
 
 if __name__ == "__main__":

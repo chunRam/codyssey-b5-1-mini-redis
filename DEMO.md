@@ -28,7 +28,7 @@ OK는 저장에 성공했다는 뜻입니다.
 
 **④ 관련 코드**
 
-[store.py 56~64행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L56-L64) — 새 키를 등록하거나 기존 값을 바꾸고 사용량을 갱신합니다.
+[store.py 56~64행](store.py#L56-L64) — 새 키를 등록하거나 기존 값을 바꾸고 사용량을 갱신합니다.
 
 <a name="q1-2"></a>
 
@@ -56,7 +56,7 @@ OK
 
 **④ 관련 코드**
 
-[store.py 90~95행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L90-L95) — 데이터를 조회하고 최근 사용 순서를 갱신합니다.
+[store.py 90~95행](store.py#L90-L95) — 데이터를 조회하고 최근 사용 순서를 갱신합니다.
 
 <a name="q1-3"></a>
 
@@ -88,9 +88,9 @@ OK
 
 **④ 관련 코드**
 
-[store.py 104~112행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L104-L112) — 키가 없으면 0을 반환하고, 있으면 삭제 후 1을 반환합니다.
+[store.py 104~112행](store.py#L104-L112) — 키가 없으면 0을 반환하고, 있으면 삭제 후 1을 반환합니다.
 
-[store.py 38~43행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L38-L43) — 만료 예약, 사용 순서, 저장된 값과 사용량을 함께 정리합니다.
+[store.py 38~43행](store.py#L38-L43) — 만료 예약, 사용 순서, 저장된 값과 사용량을 함께 정리합니다.
 
 <a name="q1-4"></a>
 
@@ -122,7 +122,7 @@ OK
 
 **④ 관련 코드**
 
-[store.py 96~97행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L96-L97) — 키가 있으면 1, 없으면 0을 반환합니다.
+[store.py 96~97행](store.py#L96-L97) — 키가 있으면 1, 없으면 0을 반환합니다.
 
 <a name="q1-5"></a>
 
@@ -156,7 +156,7 @@ OK
 
 **④ 관련 코드**
 
-[store.py 80~81행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L80-L81) — 해시맵에 저장된 키의 개수를 반환합니다.
+[store.py 80~81행](store.py#L80-L81) — 해시맵에 저장된 키의 개수를 반환합니다.
 
 <a name="q1-6"></a>
 
@@ -188,7 +188,7 @@ OK
 
 **④ 관련 코드**
 
-[store.py 82~84행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L82-L84) — 키에 번호를 붙여 출력합니다. 키가 없으면 빈 목록을 표시합니다.
+[store.py 82~84행](store.py#L82-L84) — 키에 번호를 붙여 출력합니다. 키가 없으면 빈 목록을 표시합니다.
 
 ## 2. LRU 자동 제거: maxmemory 설정 후 제한 초과 시 가장 오래된 키가 자동 제거되는가?
 
@@ -232,9 +232,9 @@ OK
 
 **④ 관련 코드**
 
-[store.py 90~95행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L90-L95) — 조회한 a를 최근 사용 순서의 맨 앞으로 옮깁니다.
+[store.py 90~95행](store.py#L90-L95) — 조회한 a를 최근 사용 순서의 맨 앞으로 옮깁니다.
 
-[store.py 65~68행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L65-L68) — 한도를 넘으면 맨 뒤에 있는 b를 지우고 제거 횟수를 올립니다.
+[store.py 65~68행](store.py#L65-L68) — 한도를 넘으면 맨 뒤에 있는 b를 지우고 제거 횟수를 올립니다.
 
 ## 3. 메모리 정보 확인: INFO memory에서 used_memory/maxmemory/evicted_keys가 규칙에 맞게 출력되는가?
 
@@ -276,9 +276,9 @@ UTF-8에서 k는 1바이트, 한은 3바이트입니다. 4바이트를 채운 �
 
 **④ 관련 코드**
 
-[store.py 52~68행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L52-L68) — 키와 값의 바이트 수를 더하고 한도를 넘으면 오래된 키를 제거합니다.
+[store.py 52~68행](store.py#L52-L68) — 키와 값의 바이트 수를 더하고 한도를 넘으면 오래된 키를 제거합니다.
 
-[store.py 77~79행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L77-L79) — 사용량, 한도, 누적 제거 수를 출력합니다.
+[store.py 77~79행](store.py#L77-L79) — 사용량, 한도, 누적 제거 수를 출력합니다.
 
 ## 4. TTL 관리: EXPIRE/TTL 규칙이 동작하며 만료된 키가 적절히 제거되는가?
 
@@ -323,9 +323,9 @@ OK
 
 **④ 관련 코드**
 
-[store.py 98~112행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L98-L112) — 만료 시각을 예약하고 남은 초를 계산합니다.
+[store.py 98~112행](store.py#L98-L112) — 만료 시각을 예약하고 남은 초를 계산합니다.
 
-[store.py 45~50행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L45-L50) — 기한이 지난 키를 다음 명령 전에 정리합니다.
+[store.py 45~50행](store.py#L45-L50) — 기한이 지난 키를 다음 명령 전에 정리합니다.
 
 <a name="q4-2"></a>
 
@@ -359,7 +359,7 @@ OK
 
 **④ 관련 코드**
 
-[store.py 59~64행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L59-L64) — 기존 만료 예약을 취소하고 새 값을 저장합니다.
+[store.py 59~64행](store.py#L59-L64) — 기존 만료 예약을 취소하고 새 값을 저장합니다.
 
 ## 5. 에러 처리: 잘못된 명령/인자/정수 오류/OOM이 표준 형식으로 출력되는가?
 
@@ -387,7 +387,7 @@ HELLO를 알 수 없는 명령으로 표시하면 정상입니다.
 
 **④ 관련 코드**
 
-[mini_redis.py 49~60행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/mini_redis.py#L49-L60) — 지원하는 명령어인지 확인합니다.
+[mini_redis.py 49~60행](mini_redis.py#L49-L60) — 지원하는 명령어인지 확인합니다.
 
 <a name="q5-2"></a>
 
@@ -413,7 +413,7 @@ GET에는 키 한 개가 필요하므로 인자 개수 오류가 표시됩니다
 
 **④ 관련 코드**
 
-[mini_redis.py 53~62행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/mini_redis.py#L53-L62) — 필요한 인자 수와 실제 입력 개수를 비교합니다.
+[mini_redis.py 53~62행](mini_redis.py#L53-L62) — 필요한 인자 수와 실제 입력 개수를 비교합니다.
 
 <a name="q5-3"></a>
 
@@ -439,7 +439,7 @@ abc는 정수가 아니므로 설정이 거절됩니다.
 
 **④ 관련 코드**
 
-[mini_redis.py 28~38행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/mini_redis.py#L28-L38) — 정수 형식과 허용 범위를 검사합니다.
+[mini_redis.py 28~38행](mini_redis.py#L28-L38) — 정수 형식과 허용 범위를 검사합니다.
 
 <a name="q5-4"></a>
 
@@ -471,6 +471,22 @@ k와 한은 합쳐서 4바이트입니다. k와 한글은 7바이트라 저장�
 
 **④ 관련 코드**
 
-[store.py 52~55행](https://github.com/chunRam/codyssey-b5-1-mini-redis/blob/main/store.py#L52-L55) — 기존 값을 바꾸기 전에 크기를 검사하고, 한도를 넘으면 OOM 오류를 반환합니다.
+[store.py 52~55행](store.py#L52-L55) — 기존 값을 바꾸기 전에 크기를 검사하고, 한도를 넘으면 OOM 오류를 반환합니다.
 
 [전체 목차](README.md)
+
+<a name="checks"></a>
+
+## 발표 전 자동 검증
+
+아래 명령은 Mini Redis를 종료한 뒤 같은 폴더에서 **터미널에 한 줄씩** 입력합니다.
+
+| 명령 | 확인할 결과 |
+|---|---|
+| `python3 -m unittest -v` | 자료구조, 명령 처리, 실제 실행 창의 오류 복구와 종료까지 20개 테스트가 끝나면 `OK`가 나옵니다. |
+| `python3 demo.py --auto` | 4번 장면에서 3.1초 기다립니다. 5번 오류도 예상한 출력입니다. 마지막에 `시연 완료 · 6개 장면 통과`를 확인합니다. |
+| `python3 scale.py` | 가상 시각 59초에 10만 건, 60초와 61초에 0건입니다. 만료 후 사용량과 LRU 제거 수가 모두 0인지 확인합니다. 처리 시간은 컴퓨터마다 다릅니다. |
+
+발표 중에는 `python3 demo.py 2`처럼 장면 번호를 지정할 수 있습니다. 1~5번은 해당 평가 문항, 6번은 충돌·버킷 확장·만료 순서를 보여 줍니다. [발표 가이드](guide.html)를 브라우저로 열면 인터넷 없이도 코드와 설명을 함께 볼 수 있습니다.
+
+아래 표는 필수 평가 17문항을 다룹니다. 명세의 선택 보너스 5개는 기존 구현 범위에서 제외했습니다.
